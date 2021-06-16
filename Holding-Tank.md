@@ -1,5 +1,5 @@
-Planning
-Development
-Testing
-Release 
-Post-Release Patches
+* Planning
+* Development
+* Testing
+* Release 
+* Post-Release Patches
